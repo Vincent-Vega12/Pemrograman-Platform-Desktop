@@ -1,10 +1,36 @@
+
+<div align="center">
+
 # 🖥️ Pemrograman Platform Desktop
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:F20227,50:203A43,100:2C5364&height=200&section=header&text=Desktop%20Development&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Semester%205%20%7C%20Informatika&descAlignY=60&animation=fadeIn)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Desktop%20Development&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Semester%205%20%7C%20Informatika&descAlignY=60&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+My+Learning+Repository!;Learning+Desktop+Application+Development;Python+%7C+Tkinter+%7C+MySQL;Building+Applications+One+Commit+at+a+Time)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+My+Learning+Repository!;Python+Desktop+Application+Development;Tkinter+%7C+MySQL+%7C+Matplotlib;Learn+%2C+Build+%2C+Break+%2C+Fix+%2C+Repeat." alt="Typing SVG"/>
+</a>
+
+<br/>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-blue?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<br/>
+
+[📚 Learning Journey](#-learning-journey) •
+[🛠️ Technologies](#️-technologies--tools) •
+[📂 Repository](#-repository-structure) •
+[🎯 Learning Goals](#-learning-goals) •
+[🎓 Resources](#-learning-resources) •
+[📈 Statistics](#-github-statistics)
+
+</div>
 
 ---
+
+<div align="center">
 
 ## 👋 About This Repository
 
@@ -16,10 +42,22 @@ Di sini terdapat berbagai materi, latihan, tugas praktikum, serta proyek aplikas
 
 Repository ini menjadi tempat untuk mempelajari konsep pemrograman desktop, pengembangan antarmuka grafis, pengelolaan file, integrasi database, visualisasi data, hingga proses distribusi aplikasi.
 
+<br/>
+
+![Learning](https://img.shields.io/badge/Status-Continuous%20Learning-00C853?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Desktop-2196F3?style=flat-square)
+![Language](https://img.shields.io/badge/Language-Python-FFD43B?style=flat-square)
+
+</div>
+
+---
+
 ## 📚 Learning Journey
 
+<div align="center">
+
 | **No.** | **Materi** | **Deskripsi** |
-| ------- | ---------- | ------------- |
+|:---:|---|---|
 | 01 | 🐍 Fundamental GUI | Dasar pembuatan antarmuka grafis menggunakan Python dan Tkinter |
 | 02 | ⚡ Event-Driven Programming | Penerapan event, callback, dan interaksi pengguna dalam aplikasi desktop |
 | 03 | 📁 File Management | Pengelolaan file, direktori, serta operasi baca dan tulis data |
@@ -28,22 +66,37 @@ Repository ini menjadi tempat untuk mempelajari konsep pemrograman desktop, peng
 | 06 | 📦 Application Distribution | Pengemasan dan distribusi aplikasi desktop menggunakan PyInstaller |
 | 07 | 📝 Tugas dan Quiz | Implementasi materi melalui latihan, tugas, dan evaluasi pembelajaran |
 
+</div>
+
+---
+
+<div align="center">
+
 ## 🛠️ Technologies & Tools
 
-![Technologies](https://skillicons.dev/icons?i=python,sqlite,mysql,git,github,vscode&theme=dark)
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark" />
 
 ### Tools yang Digunakan
 
-- **Python** — Bahasa pemrograman utama untuk pengembangan aplikasi desktop.
-- **Tkinter** — Library Python untuk membangun antarmuka grafis (GUI).
-- **Matplotlib** — Library untuk visualisasi data dalam bentuk grafik.
-- **NumPy** — Library untuk operasi numerik dan pengolahan data.
-- **MySQL / MariaDB** — Database untuk penyimpanan dan pengelolaan data aplikasi.
-- **PyInstaller** — Tool untuk mengemas aplikasi Python menjadi executable.
-- **Git & GitHub** — Version control dan dokumentasi pengembangan proyek.
-- **Visual Studio Code** — Editor kode untuk pengembangan aplikasi.
+</div>
+
+| Teknologi | Deskripsi |
+|---|---|
+| **Python** | Bahasa pemrograman utama untuk pengembangan aplikasi desktop |
+| **Tkinter** | Library Python untuk membangun antarmuka grafis (GUI) |
+| **Matplotlib** | Library untuk visualisasi data dalam bentuk grafik |
+| **NumPy** | Library untuk operasi numerik dan pengolahan data |
+| **MySQL / MariaDB** | Database untuk penyimpanan dan pengelolaan data aplikasi |
+| **PyInstaller** | Tool untuk mengemas aplikasi Python menjadi executable |
+| **Git & GitHub** | Version control dan dokumentasi pengembangan proyek |
+| **Visual Studio Code** | Editor kode untuk pengembangan aplikasi |
+
+---
 
 ## 📂 Repository Structure
+
+<details>
+<summary><b>📁 Klik untuk melihat struktur repository</b></summary>
 
 ```text
 Pemrograman-Platform-Desktop/
@@ -67,9 +120,17 @@ Pemrograman-Platform-Desktop/
 └── aplikasi_biodata.log
 ```
 
+</details>
+
 <sub>Struktur direktori dapat berkembang mengikuti materi, praktikum, dan tugas perkuliahan.</sub>
 
+---
+
+<div align="center">
+
 ## 🎯 Learning Goals
+
+</div>
 
 - Memahami dasar pengembangan aplikasi desktop menggunakan Python.
 - Membangun antarmuka grafis menggunakan Tkinter.
@@ -81,29 +142,71 @@ Pemrograman-Platform-Desktop/
 - Meningkatkan kemampuan problem solving melalui praktik langsung.
 - Menerapkan version control menggunakan Git dan GitHub.
 
+---
+
+<div align="center">
+
 ## 🎓 Learning Resources
 
 Materi perkuliahan dan modul pembelajaran dapat diakses melalui platform MOOC UIN Sunan Kalijaga.
 
-[MOOC UIN Sunan Kalijaga](https://mooc.uin-suka.ac.id/pemrograman-desktop/)
+<br/>
 
-[**Akses Modul Pembelajaran Pemrograman Desktop**](https://mooc.uin-suka.ac.id/pemrograman-desktop/)
+<a href="https://mooc.uin-suka.ac.id/pemrograman-desktop/">
+<img src="https://img.shields.io/badge/MOOC-UIN%20Sunan%20Kalijaga-blue?style=for-the-badge&logo=googleclassroom&logoColor=white"/>
+</a>
 
-*Sumber materi, modul, praktikum, dan aktivitas pembelajaran perkuliahan.*
+<br/><br/>
 
-## 📈 GitHub Statistics
+<a href="https://mooc.uin-suka.ac.id/pemrograman-desktop/">
+<b>📖 Akses Modul Pembelajaran Pemrograman Desktop</b>
+</a>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vincent-Vega12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<br/><br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vincent-Vega12&layout=compact&theme=tokyonight&hide_border=true)
+<sub>Sumber materi, modul, praktikum, dan aktivitas pembelajaran perkuliahan.</sub>
+
+</div>
 
 ---
 
-### 💻 Learn, Build, Break, Fix, Repeat.
+<div align="center">
 
-*One commit at a time.*
+## 📈 GitHub Statistics
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F20227,50:203A43,100:2C5364&height=100&section=footer)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vincent-Vega12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vincent-Vega12&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vincent-Vega12&theme=tokyonight&hide_border=true" width="70%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vincent-Vega12&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💻 Learn, Build, Break, Fix, Repeat.
+
+### *One commit at a time.*
+
+<br/>
+
+![Visitors](https://komarev.com/ghpvc/?username=Vincent-Vega12&label=Repository%20Views&color=blueviolet&style=flat)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer"/>
+
+⭐ **Feel free to explore this repository and follow my learning journey!**
+
+</div>
+
+---
 
 ## About
 
